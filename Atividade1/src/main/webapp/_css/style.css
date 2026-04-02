@@ -1,0 +1,88 @@
+@charset "ISO-8859-1";
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f0f2f5;
+    color: #222;
+    margin: 40px auto;
+    max-width: 860px;
+    padding: 0 20px;
+}
+
+/* Cabecalho com nome e foto lado a lado */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.dados-nome {
+    flex: 1;
+}
+
+h1 {
+    font-size: 28px;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+    border-bottom: 3px solid #2c7da0;
+    padding-bottom: 6px;
+}
+
+h2 {
+    font-size: 18px;
+    color: #2c7da0;
+    margin-top: 0;
+    margin-bottom: 10px;
+    border-left: 4px solid #2c7da0;
+    padding-left: 8px;
+}
+
+h4 {
+    font-size: 14px;
+    color: #555;
+    font-weight: normal;
+    margin-top: 4px;
+}
+
+p {
+    font-size: 14px;
+    color: #444;
+    margin: 6px 0;
+    line-height: 1.6;
+}
+
+a {
+    color: #2c7da0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+/* Foto posicionada a direita, lado oposto aos dados pessoais */
+.foto {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #2c7da0;
+    margin-left: 30px;
+    flex-shrink: 0;
+}
+
+/* Secoes do curriculo */
+.secao {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
